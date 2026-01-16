@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Romantic Rose Palette */
+    --background: 350 100% 98%;
+    --foreground: 340 30% 25%;
+
+    --card: 350 60% 97%;
+    --card-foreground: 340 30% 25%;
+
+    --popover: 350 60% 97%;
+    --popover-foreground: 340 30% 25%;
+
+    /* Primary Rose */
+    --primary: 340 60% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary Blush */
+    --secondary: 350 80% 92%;
+    --secondary-foreground: 340 40% 35%;
+
+    /* Muted Lavender */
+    --muted: 280 30% 94%;
+    --muted-foreground: 340 20% 50%;
+
+    /* Accent Gold Rose */
+    --accent: 15 80% 85%;
+    --accent-foreground: 340 40% 30%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 340 40% 88%;
+    --input: 340 40% 90%;
+    --ring: 340 60% 65%;
+
+    --radius: 1.5rem;
+
+    /* Romantic Custom Colors */
+    --rose-soft: 350 100% 95%;
+    --rose-blush: 340 80% 88%;
+    --rose-petal: 340 60% 75%;
+    --rose-deep: 340 50% 55%;
+    --rose-gold: 20 60% 85%;
+    --lavender-soft: 280 40% 92%;
+    --peach-romantic: 25 100% 90%;
+    --cream-warm: 35 100% 97%;
+    --gold-shimmer: 40 80% 75%;
+    
+    /* Gradients */
+    --gradient-romantic: linear-gradient(135deg, hsl(350 100% 95%), hsl(340 80% 88%), hsl(280 40% 92%));
+    --gradient-sunset: linear-gradient(180deg, hsl(350 100% 97%), hsl(340 60% 90%), hsl(25 100% 92%));
+    --gradient-golden: linear-gradient(135deg, hsl(40 80% 85%), hsl(20 60% 80%));
+    --gradient-petal: linear-gradient(180deg, hsl(340 80% 92%) 0%, hsl(350 100% 97%) 100%);
+    
+    /* Shadows */
+    --shadow-romantic: 0 10px 40px -10px hsla(340, 60%, 65%, 0.3);
+    --shadow-petal: 0 8px 32px rgba(255, 182, 193, 0.25);
+    --shadow-glow: 0 0 30px hsla(340, 60%, 70%, 0.4);
+
+    --sidebar-background: 350 100% 98%;
+    --sidebar-foreground: 340 30% 25%;
+    --sidebar-primary: 340 60% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 350 80% 92%;
+    --sidebar-accent-foreground: 340 40% 35%;
+    --sidebar-border: 340 40% 88%;
+    --sidebar-ring: 340 60% 65%;
+  }
+
+  .dark {
+    --background: 340 30% 8%;
+    --foreground: 350 100% 95%;
+
+    --card: 340 25% 12%;
+    --card-foreground: 350 100% 95%;
+
+    --popover: 340 25% 12%;
+    --popover-foreground: 350 100% 95%;
+
+    --primary: 340 60% 70%;
+    --primary-foreground: 340 30% 10%;
+
+    --secondary: 340 30% 18%;
+    --secondary-foreground: 350 100% 92%;
+
+    --muted: 340 25% 20%;
+    --muted-foreground: 340 30% 65%;
+
+    --accent: 20 50% 25%;
+    --accent-foreground: 350 100% 92%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 350 100% 95%;
+
+    --border: 340 25% 20%;
+    --input: 340 25% 20%;
+    --ring: 340 60% 70%;
+    
+    --rose-soft: 340 30% 15%;
+    --rose-blush: 340 40% 20%;
+    --rose-petal: 340 50% 35%;
+    --rose-deep: 340 45% 45%;
+    --rose-gold: 20 40% 30%;
+    --lavender-soft: 280 25% 18%;
+    --peach-romantic: 25 40% 20%;
+    --cream-warm: 35 30% 12%;
+    --gold-shimmer: 40 50% 40%;
+
+    --sidebar-background: 340 30% 8%;
+    --sidebar-foreground: 350 100% 95%;
+    --sidebar-primary: 340 60% 70%;
+    --sidebar-primary-foreground: 340 30% 10%;
+    --sidebar-accent: 340 30% 18%;
+    --sidebar-accent-foreground: 350 100% 92%;
+    --sidebar-border: 340 25% 20%;
+    --sidebar-ring: 340 60% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-script;
+  }
+
+  h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .romantic-container {
+    @apply min-h-screen bg-gradient-to-b from-rose-soft via-background to-rose-blush;
+  }
+
+  .romantic-card {
+    @apply bg-card/90 backdrop-blur-md border border-rose-blush rounded-3xl p-6;
+    box-shadow: var(--shadow-petal);
+  }
+
+  .romantic-button {
+    @apply bg-gradient-to-r from-primary to-rose-petal text-primary-foreground 
+           px-8 py-4 rounded-full font-body font-semibold
+           shadow-romantic transition-all duration-500 ease-out
+           hover:scale-105 hover:shadow-glow active:scale-95;
+  }
+
+  .romantic-input {
+    @apply bg-rose-soft/60 border-2 border-rose-blush rounded-2xl px-5 py-3
+           font-body text-foreground placeholder:text-muted-foreground
+           focus:outline-none focus:border-primary focus:ring-4 focus:ring-primary/20
+           transition-all duration-300;
+  }
+
+  .text-romantic-gradient {
+    @apply bg-gradient-to-r from-rose-deep via-primary to-rose-petal 
+           bg-clip-text text-transparent;
+  }
+
+  .glass-romantic {
+    @apply bg-white/40 backdrop-blur-xl border border-white/50 rounded-3xl;
+    box-shadow: 0 8px 32px rgba(255, 182, 193, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  }
+}
+
+@layer utilities {
+  .font-script {
+    font-family: 'Dancing Script', cursive;
+  }
+
+  .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  /* Romantic Color Utilities */
+  .bg-rose-soft { background-color: hsl(var(--rose-soft)); }
+  .bg-rose-blush { background-color: hsl(var(--rose-blush)); }
+  .bg-rose-petal { background-color: hsl(var(--rose-petal)); }
+  .bg-rose-deep { background-color: hsl(var(--rose-deep)); }
+  .bg-rose-gold { background-color: hsl(var(--rose-gold)); }
+  .bg-lavender-soft { background-color: hsl(var(--lavender-soft)); }
+  .bg-peach-romantic { background-color: hsl(var(--peach-romantic)); }
+  .bg-cream-warm { background-color: hsl(var(--cream-warm)); }
+  .bg-gold-shimmer { background-color: hsl(var(--gold-shimmer)); }
+
+  .text-rose-soft { color: hsl(var(--rose-soft)); }
+  .text-rose-blush { color: hsl(var(--rose-blush)); }
+  .text-rose-petal { color: hsl(var(--rose-petal)); }
+  .text-rose-deep { color: hsl(var(--rose-deep)); }
+  .text-rose-gold { color: hsl(var(--rose-gold)); }
+  .text-gold-shimmer { color: hsl(var(--gold-shimmer)); }
+
+  .border-rose-blush { border-color: hsl(var(--rose-blush)); }
+  .border-rose-petal { border-color: hsl(var(--rose-petal)); }
+
+  .shadow-romantic { box-shadow: var(--shadow-romantic); }
+  .shadow-petal { box-shadow: var(--shadow-petal); }
+  .shadow-glow { box-shadow: var(--shadow-glow); }
+
+  /* Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+  }
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    10%, 30% { transform: scale(1.15); }
+    20%, 40% { transform: scale(1.05); }
+  }
+
+  @keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1) rotate(180deg); }
+  }
+
+  @keyframes petal-fall {
+    0% {
+      transform: translateY(-100vh) translateX(0) rotate(0deg);
+      opacity: 0;
+    }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% {
+      transform: translateY(100vh) translateX(100px) rotate(720deg);
+      opacity: 0;
+    }
+  }
+
+  @keyframes bloom {
+    0% { 
+      transform: scale(0) rotate(-45deg);
+      opacity: 0;
+    }
+    60% {
+      transform: scale(1.1) rotate(5deg);
+    }
+    100% { 
+      transform: scale(1) rotate(0deg);
+      opacity: 1;
+    }
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+  }
+
+  @keyframes gentle-sway {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { 
+      box-shadow: 0 0 20px hsla(340, 60%, 65%, 0.3);
+    }
+    50% { 
+      box-shadow: 0 0 40px hsla(340, 60%, 65%, 0.6);
+    }
+  }
+
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes curtain-reveal {
+    0% { clip-path: circle(0% at 50% 50%); }
+    100% { clip-path: circle(150% at 50% 50%); }
+  }
+
+  .animate-float { animation: float 6s ease-in-out infinite; }
+  .animate-heartbeat { animation: heartbeat 1.5s ease-in-out infinite; }
+  .animate-sparkle { animation: sparkle 2s ease-in-out infinite; }
+  .animate-petal-fall { animation: petal-fall 10s linear infinite; }
+  .animate-bloom { animation: bloom 1.5s ease-out forwards; }
+  .animate-shimmer { 
+    animation: shimmer 3s linear infinite;
+    background-size: 200% auto;
+  }
+  .animate-gentle-sway { animation: gentle-sway 4s ease-in-out infinite; }
+  .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+  .animate-fade-in-up { animation: fade-in-up 0.8s ease-out forwards; }
+  .animate-curtain-reveal { animation: curtain-reveal 1.5s ease-out forwards; }
+
+  .animation-delay-100 { animation-delay: 0.1s; }
+  .animation-delay-200 { animation-delay: 0.2s; }
+  .animation-delay-300 { animation-delay: 0.3s; }
+  .animation-delay-500 { animation-delay: 0.5s; }
+  .animation-delay-700 { animation-delay: 0.7s; }
+  .animation-delay-1000 { animation-delay: 1s; }
+}

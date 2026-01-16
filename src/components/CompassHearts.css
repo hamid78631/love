@@ -1,0 +1,239 @@
+.compass-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.compass-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be185d;
+  margin: 20px 0 40px;
+  font-weight: 700;
+}
+
+.compass-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.distance-visual {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 40px 0;
+  position: relative;
+}
+
+.city {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.city-label-simple {
+  font-weight: 700;
+  color: #be185d;
+  font-size: 1.5rem;
+}
+
+.city-icon {
+  font-size: 3rem;
+}
+
+.city-label {
+  font-weight: 600;
+  color: #be185d;
+  font-size: 1.1rem;
+}
+
+.distance-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, #fbcfe8, #ec4899, #fbcfe8);
+  position: relative;
+  margin: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.distance-value {
+  background: white;
+  padding: 0 15px;
+  font-size: 1.1rem;
+  color: #be185d;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.countdown-box {
+  background: linear-gradient(135deg, #fef3c7, #fce7f3);
+  padding: 30px;
+  border-radius: 15px;
+  border: 3px solid #fbcfe8;
+  margin: 40px 0;
+  text-align: center;
+}
+
+.countdown-label {
+  font-size: 1.2rem;
+  color: #be185d;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.countdown-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fbcfe8;
+  min-width: 70px;
+}
+
+.countdown-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ec4899;
+}
+
+.countdown-label-small {
+  font-size: 0.8rem;
+  color: #be185d;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.countdown-separator {
+  font-size: 1.5rem;
+  color: #ec4899;
+  font-weight: 700;
+}
+
+.thinking-button {
+  width: 100%;
+  padding: 20px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.thinking-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+}
+
+.thinking-button.active {
+  animation: buttonPulse 0.5s ease;
+  background: linear-gradient(135deg, #f472b6, #ec4899);
+}
+
+@keyframes buttonPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.thinking-animation {
+  position: relative;
+  height: 100px;
+  margin-top: 20px;
+}
+
+.heart-float {
+  position: absolute;
+  font-size: 2rem;
+  animation: floatUp 2s ease-out forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0);
+  }
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #ec4899;
+  color: #be185d;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: #ec4899;
+  color: white;
+  transform: translateX(-5px);
+}
+
+@media (max-width: 768px) {
+  .compass-section {
+    padding: 20px 10px;
+  }
+
+  .compass-title {
+    font-size: 1.8rem;
+  }
+
+  .compass-container {
+    padding: 20px;
+  }
+
+  .distance-visual {
+    margin: 20px 0;
+  }
+
+  .distance-line {
+    margin: 0 10px;
+  }
+
+  .countdown-item {
+    min-width: 60px;
+    padding: 15px 10px;
+  }
+
+  .countdown-number {
+    font-size: 1.5rem;
+  }
+}

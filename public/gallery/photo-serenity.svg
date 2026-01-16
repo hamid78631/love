@@ -1,0 +1,43 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE5EC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFC0D3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="face-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A574;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C49060;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fond dégradé -->
+  <rect width="400" height="600" fill="url(#bg-grad)"/>
+  
+  <!-- Fenêtre de voiture -->
+  <rect x="30" y="100" width="340" height="380" fill="rgba(255,255,255,0.3)" stroke="#FFB3C6" stroke-width="3" rx="15"/>
+  
+  <!-- Tête/Visage -->
+  <ellipse cx="200" cy="200" rx="70" ry="80" fill="url(#face-grad)" opacity="0.9"/>
+  
+  <!-- Cheveux -->
+  <path d="M 130 180 Q 130 120 200 120 Q 270 120 270 180" fill="#2D1810" opacity="0.8"/>
+  
+  <!-- Turban/Headwrap -->
+  <ellipse cx="200" cy="140" rx="75" ry="35" fill="#D4A574" opacity="0.7"/>
+  <path d="M 160 135 Q 200 125 240 135" stroke="#C49060" stroke-width="2" fill="none"/>
+  
+  <!-- Cou et épaules -->
+  <rect x="160" y="280" width="80" height="60" fill="url(#face-grad)" opacity="0.8" rx="10"/>
+  
+  <!-- Chemise blanche -->
+  <ellipse cx="200" cy="380" rx="90" ry="80" fill="#F5F5F0" opacity="0.9"/>
+  
+  <!-- Détails -->
+  <circle cx="160" cy="320" r="8" fill="#E8D4C0" opacity="0.7"/>
+  
+  <!-- Texte poétique -->
+  <text x="200" y="520" font-size="20" fill="#C94A7E" text-anchor="middle" font-family="'Dancing Script', cursive" font-weight="bold">Toi, ma Rose</text>
+  
+  <!-- Petit cœur -->
+  <path d="M 200 540 Q 192 532 192 525 Q 192 520 200 520 Q 208 520 208 525 Q 208 532 200 540" fill="#FF99AC" opacity="0.8"/>
+</svg>

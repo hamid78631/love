@@ -1,0 +1,9 @@
+[
+  {
+    "id": "sample",
+    "src": "/photos/galerie_elle/sample.webp",
+    "fallback": "/photos/galerie_elle/sample.jpg",
+    "placeholder": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD...",
+    "caption": "Mon sourire"
+  }
+]

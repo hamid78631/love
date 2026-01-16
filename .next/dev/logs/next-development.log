@@ -1,0 +1,15 @@
+[00:00:00.956] Server  LOG     ✓ Ready in 622ms
+[00:01:39.859] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/components/Audio/AudioProvider.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:01:39.875] Server  LOG     ✓ Compiled in 30ms
+[00:01:42.237] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:02:19.140] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:02:22.348] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:02:24.223] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:02:40.507] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:02:49.152] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:04:39.531] Server  LOG     ✓ Compiled in 21ms
+[00:05:20.654] Browser LOG     Autoplay bloqué - cliquez sur la page: {}
+[00:07:21.695] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/components/Audio/AudioProvider.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:07:21.788] Server  LOG     ✓ Compiled in 15ms
+[00:07:22.489] Browser LOG     Musique lancée
+[00:07:47.399] Browser LOG     Musique lancée

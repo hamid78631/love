@@ -1,0 +1,257 @@
+.kiss-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.kiss-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be185d;
+  margin: 20px 0 40px;
+  font-weight: 700;
+}
+
+.kiss-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+}
+
+.kiss-instruction {
+  font-size: 1.2rem;
+  color: #be185d;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.kiss-box-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 60px 0;
+  min-height: 300px;
+}
+
+.kiss-heart {
+  width: 150px;
+  height: 150px;
+  font-size: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fef3c7, #fce7f3);
+  border: 4px solid #fbcfe8;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease;
+  position: relative;
+  z-index: 10;
+}
+
+.kiss-heart:active {
+  transform: scale(0.95);
+}
+
+.kiss-heart.pressed {
+  animation: heartPress 0.3s ease;
+  box-shadow: 0 0 30px rgba(236, 72, 153, 0.5),
+    inset 0 0 20px rgba(236, 72, 153, 0.2);
+}
+
+@keyframes heartPress {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.progress-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 200px;
+}
+
+.progress-ring-circle {
+  fill: none;
+  stroke: #ec4899;
+  stroke-width: 4;
+  stroke-dasharray: 565.48;
+  stroke-dashoffset: 565.48;
+  transition: stroke-dashoffset 0.05s linear;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+.intensity-bar {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 6px;
+  background: #e9d5ff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #fbcfe8;
+}
+
+.intensity-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ec4899, #f472b6);
+  transition: width 0.05s linear;
+}
+
+.falling-heart {
+  position: fixed;
+  font-size: 2rem;
+  pointer-events: none;
+  opacity: 0;
+}
+
+@keyframes fall {
+  0% {
+    opacity: 1;
+    transform: translateY(-100px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(window.innerHeight) scale(0);
+  }
+}
+
+.revealed-message {
+  animation: messageReveal 0.5s ease;
+  margin-top: 40px;
+}
+
+@keyframes messageReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.message-box {
+  background: linear-gradient(135deg, #fef3c7, #fce7f3);
+  border: 3px solid #fbcfe8;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+}
+
+.message-box h2 {
+  color: #be185d;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.message-box p {
+  color: #9f1239;
+  font-size: 1.1rem;
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.message-box .signature {
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.reset-btn {
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.reset-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(236, 72, 153, 0.3);
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #ec4899;
+  color: #be185d;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: #ec4899;
+  color: white;
+  transform: translateX(-5px);
+}
+
+@media (max-width: 768px) {
+  .kiss-section {
+    padding: 20px 10px;
+  }
+
+  .kiss-title {
+    font-size: 1.8rem;
+  }
+
+  .kiss-container {
+    padding: 20px;
+  }
+
+  .kiss-box-wrapper {
+    margin: 40px 0;
+    min-height: 250px;
+  }
+
+  .kiss-heart {
+    width: 120px;
+    height: 120px;
+    font-size: 3.5rem;
+  }
+
+  .progress-ring {
+    width: 160px;
+    height: 160px;
+  }
+
+  .intensity-bar {
+    width: 120px;
+  }
+}

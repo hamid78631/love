@@ -1,0 +1,130 @@
+/* Games Section */
+.games-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fce7f3 0%, #fbcfe8 50%, #f9a8d4 100%);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.games-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #be185d;
+  margin: 20px 0 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.games-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #9f1239;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #ec4899;
+  color: #be185d;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  background: #ec4899;
+  color: white;
+  transform: translateX(-5px);
+}
+
+/* Games Menu */
+.games-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.game-button {
+  background: white;
+  border: 3px solid #fbcfe8;
+  border-radius: 20px;
+  padding: 40px 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.game-button:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(236, 72, 153, 0.3);
+  border-color: #ec4899;
+}
+
+.game-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.game-name {
+  font-size: 1.5rem;
+  color: #be185d;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.game-desc {
+  font-size: 0.95rem;
+  color: #ec4899;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .games-section {
+    padding: 20px 10px;
+  }
+
+  .games-title {
+    font-size: 1.8rem;
+  }
+
+  .games-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .games-menu {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .game-button {
+    padding: 30px 20px;
+  }
+
+  .game-icon {
+    font-size: 3rem;
+  }
+
+  .game-name {
+    font-size: 1.2rem;
+  }
+
+  .game-desc {
+    font-size: 0.85rem;
+  }
+}
+

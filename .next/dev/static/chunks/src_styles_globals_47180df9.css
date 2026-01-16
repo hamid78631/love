@@ -1,0 +1,243 @@
+@import "https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Nunito:wght@400;700&display=swap";
+/* [project]/src/styles/globals.css [app-client] (css) */
+:root {
+  --rose-powder: #ffe5ec;
+  --rose-light: #ffc0d3;
+  --rose-tender: #ffb3c6;
+  --rose-pastel: #f4acb7;
+  --cream: #fff8f0;
+  --lavender-soft: #e6deff;
+  --peach: #ffdab9;
+  --mint-pale: #e8f8f5;
+  --rose-metallic: #e8b4bc;
+  --nacre: #fffbf7;
+  --text: #8b4764;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --radius-lg: 24px;
+  --btn-height: 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: .001ms !important;
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, .btn-romantic {
+  min-height: var(--btn-height);
+  border-radius: 999px;
+  padding: 12px 18px;
+}
+
+@media (min-width: 769px) {
+  :root {
+    --btn-height: 56px;
+    --space-md: 24px;
+  }
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, var(--cream), var(--rose-powder));
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  font-family: Nunito, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial;
+}
+
+@keyframes petalFall {
+  0% {
+    opacity: 1;
+    transform: translateY(-10vh)rotate(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(110vh)rotate(360deg);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  10%, 30% {
+    transform: scale(1.05);
+  }
+
+  20% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes bloomFlower {
+  0% {
+    opacity: 0;
+    transform: scale(0)rotate(-30deg);
+  }
+
+  60% {
+    transform: scale(1.05)rotate(5deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1)rotate(0);
+  }
+}
+
+.petal {
+  background: radial-gradient(circle, #ffb3c6, #ff8fab);
+  border-radius: 50% 30%;
+  width: 12px;
+  height: 8px;
+  animation: 8s linear infinite petalFall;
+  position: absolute;
+}
+
+.heartbeat {
+  animation: 1.8s ease-in-out infinite heartbeat;
+}
+
+.pre-heart {
+  background: radial-gradient(circle at 30% 30%, var(--rose-tender), var(--rose-pastel));
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  box-shadow: 0 10px 40px #ffb3c666;
+}
+
+.pre-heart .inner {
+  background: linear-gradient(#ffffff1f, #fff0);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 86%;
+  height: 86%;
+  display: flex;
+}
+
+@media (max-width: 480px) {
+  .pre-heart {
+    width: 180px;
+    height: 180px;
+  }
+
+  .pre-heart .inner {
+    width: 88%;
+    height: 88%;
+  }
+
+  .btn-romantic {
+    min-height: 52px;
+    padding: 14px 20px;
+  }
+}
+
+@media (hover: none) {
+  .btn-romantic:hover {
+    transform: none;
+    box-shadow: 0 8px 24px #ffb3c666;
+  }
+}
+
+.hold-indicator {
+  background: #fff3;
+  border-radius: 999px;
+  width: 150px;
+  height: 12px;
+  overflow: hidden;
+}
+
+.hold-indicator > i {
+  background: linear-gradient(90deg, #ffb3c6, #ff8fab);
+  width: 0%;
+  height: 100%;
+  transition: width .2s linear;
+  display: block;
+}
+
+.btn-romantic {
+  color: #fff;
+  background: linear-gradient(135deg, #ffb3c6, #ff8fab);
+  border: 2px solid #ffd6e8;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-family: Nunito, sans-serif;
+  font-weight: 600;
+  transition: all .35s;
+  box-shadow: 0 8px 24px #ffb3c666;
+}
+
+.btn-romantic:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px #ffb3c699;
+}
+
+.btn-romantic:active {
+  transform: scale(.98);
+}
+
+.romantic-card {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background: #ffffffe6;
+  border: 1px solid #ffb6c14d;
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 8px 32px #ffb6c133;
+}
+
+.romantic-input {
+  color: #8b4764;
+  background: #fff5fa99;
+  border: 2px solid #ffd6e8;
+  border-radius: 20px;
+  padding: 12px 16px;
+  font-family: Nunito, sans-serif;
+  transition: all .3s;
+}
+
+.romantic-input:focus {
+  background: #fffffff2;
+  border-color: #ffb3c6;
+  outline: none;
+  box-shadow: 0 0 0 6px #ffb3c61f;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.sparkle {
+  animation: 1.5s ease-in-out infinite sparkle;
+}
+
+/*# sourceMappingURL=src_styles_globals_47180df9.css.map*/
