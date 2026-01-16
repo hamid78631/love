@@ -187,7 +187,7 @@ const VirtualLoveSection = ({ onBack, partnerName }: VirtualLoveSectionProps) =>
       </header>
 
       {/* Chat Container */}
-      <main className="flex-1 px-4 py-6 overflow-y-auto">
+      <main className="flex-1 px-4 py-4 overflow-y-auto pb-32">
         <div className="max-w-2xl mx-auto">
           {/* Messages */}
           <div className="space-y-4 mb-20">
@@ -232,9 +232,9 @@ const VirtualLoveSection = ({ onBack, partnerName }: VirtualLoveSectionProps) =>
       </main>
 
       {/* Message Input */}
-      <div className="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-pink-200 p-4">
+      <div className="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-pink-200 p-2">
         <div className="max-w-2xl mx-auto">
-          <div className="flex gap-3">
+          <div className="flex gap-2">
             <div className="flex-1 relative">
               <input
                 type="text"
@@ -242,76 +242,76 @@ const VirtualLoveSection = ({ onBack, partnerName }: VirtualLoveSectionProps) =>
                 onChange={(e) => setNewMessage(e.target.value)}
                 onKeyPress={(e) => e.key === 'Enter' && handleSendMessage()}
                 placeholder="Écris ton message d'amour..."
-                className="w-full px-4 py-3 pr-12 border border-pink-200 rounded-full focus:outline-none focus:border-pink-400 focus:ring-2 focus:ring-pink-100 transition-all"
+                className="w-full px-3 py-2 pr-10 border border-pink-200 rounded-full focus:outline-none focus:border-pink-400 focus:ring-2 focus:ring-pink-100 transition-all text-sm"
                 disabled={isTyping}
               />
               <div className="absolute right-2 top-1/2 -translate-y-1/2">
-                <Heart className="w-5 h-5 text-pink-400 animate-pulse" />
+                <Heart className="w-4 h-4 text-pink-400 animate-pulse" />
               </div>
             </div>
             
             <button
                 onClick={handleSendMessage}
                 disabled={!newMessage.trim() || isTyping}
-                className="p-3 bg-gradient-to-r from-pink-500 to-rose-500 text-white rounded-full hover:from-pink-600 hover:to-rose-600 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                className="p-2 bg-gradient-to-r from-pink-500 to-rose-500 text-white rounded-full hover:from-pink-600 hover:to-rose-600 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                <Send className="w-5 h-5" />
+                <Send className="w-4 h-4" />
               </button>
           </div>
           
           {/* Quick Actions */}
-          <div className="flex gap-2 mt-3 justify-center flex-wrap">
+          <div className="flex gap-1 mt-2 justify-center flex-wrap">
             <button 
               onClick={() => handleQuickMessage("Je t'aime plus que tout au monde 💕")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               💕 Je t'aime
             </button>
             <button 
               onClick={() => handleQuickMessage("Tu me manques terriblement 🤗")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               🤗 Tu me manques
             </button>
             <button 
               onClick={() => handleQuickMessage("Je pense à toi en ce moment même 💫")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               💫 Pense à toi
             </button>
             <button 
               onClick={() => handleQuickMessage("J'ai tellement hâte de juillet ! 🌹")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               🌹 Hâte de juillet
             </button>
             <button 
               onClick={() => handleQuickMessage("Fais de beaux rêves mon amour 🌙")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               🌙 Bonne nuit
             </button>
             <button 
               onClick={() => handleQuickMessage("Passe une magnifique journée mon soleil ☀️")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               ☀️ Bonne journée
             </button>
             <button 
               onClick={() => handleQuickMessage("J'ai fait de beaux rêves de toi cette nuit 🤗")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               🤗 Rêve de toi
             </button>
             <button 
               onClick={() => handleQuickMessage("Tu es absolument parfaite à mes yeux 💖")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               💖 Tu es parfait(e)
             </button>
             <button 
               onClick={() => handleQuickMessage("J'ai une surprise pour toi... 💌")}
-              className="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
+              className="px-2 py-1 bg-pink-100 text-pink-600 rounded-full text-xs hover:bg-pink-200 transition-colors"
             >
               💌 Une surprise pour toi
             </button>

@@ -7,7 +7,8 @@ const AudioPlayer = () => {
 
   const tracks = [
     '/audio/ocean_eyes.mp3',
-    '/audio/beyonce.mp3'
+    '/audio/beyonce.mp3',
+    '/audio/billy.mp3'
   ];
 
   useEffect(() => {
